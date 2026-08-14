@@ -1,0 +1,71 @@
+<h1 align="center">proofofbots</h1>
+
+<p align="center">
+  Research and resources on the tracking, bot detection and anti-fraud services the web runs on.
+</p>
+
+<p align="center">
+  How they fingerprint, what they collect, what the signals actually prove.<br />
+  Everything reproducible from a pinned build, with the limits written down.
+</p>
+
+---
+
+### Projects
+
+<table>
+  <tr>
+    <td width="90" align="center" valign="middle">
+      <a href="https://github.com/proofofbots/fingerprint-pro-internals">
+        <img src="https://raw.githubusercontent.com/proofofbots/fingerprint-pro-internals/main/docs/logo-mark.svg" width="56" alt="Fingerprint Pro Internals" />
+      </a>
+    </td>
+    <td valign="middle">
+      <a href="https://github.com/proofofbots/fingerprint-pro-internals"><b>fingerprint-pro-internals</b></a><br />
+      Fingerprint Pro v4, deobfuscated and documented. 143 signals named, the obfuscated bundle
+      unpacked, the binary wire format decoded, every collector runnable on its own.<br />
+      <a href="https://proofofbots.github.io/fingerprint-pro-internals/">Docs</a> ·
+      <a href="https://proofofbots.github.io/fingerprint-pro-internals/explorer.html">Live explorer</a> ·
+      <a href="https://proofofbots.github.io/fingerprint-pro-internals/reference/signals.html">Signal map</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="90" align="center" valign="middle">
+      <samp>02</samp>
+    </td>
+    <td valign="middle">
+      <b>kasada</b> &nbsp;<sub>in progress</sub><br />
+      Kasada Bot Defense. The name is all that gets disclosed until the
+      reproduction holds up.
+    </td>
+  </tr>
+  <tr>
+    <td width="90" align="center" valign="middle">
+      <samp>03</samp>
+    </td>
+    <td valign="middle">
+      <b>undisclosed</b> &nbsp;<sub>next up</sub><br />
+      Another vendor in the same class. Named on release.
+    </td>
+  </tr>
+  <tr>
+    <td width="90" align="center" valign="middle">
+      <samp>04</samp>
+    </td>
+    <td valign="middle">
+      <b>undisclosed</b> &nbsp;<sub>queued</sub><br />
+      Same treatment, different stack.
+    </td>
+  </tr>
+  <tr>
+    <td width="90" align="center" valign="middle">
+      <samp>05</samp>
+    </td>
+    <td valign="middle">
+      <b>undisclosed</b> &nbsp;<sub>queued</sub><br />
+      Not saying yet.
+    </td>
+  </tr>
+</table>
+
+<sub>Rows fill in as each teardown ships. Nothing is announced before it is reproducible.</sub>
