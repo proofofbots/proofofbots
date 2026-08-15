@@ -69,3 +69,48 @@
 </table>
 
 <sub>Rows fill in as each teardown ships. Nothing is announced before it is reproducible.</sub>
+
+---
+
+### PGP
+
+<table>
+  <tr>
+    <td valign="middle"><sub>UID</sub></td>
+    <td valign="middle"><code>proofofbots &lt;proofofbot@pm.me&gt;</code></td>
+  </tr>
+  <tr>
+    <td valign="middle"><sub>FINGERPRINT</sub></td>
+    <td valign="middle"><code>1773 1743 DED0 58C5 AFD9 C2CF CE5E 01BD 4E25 92C1</code></td>
+  </tr>
+  <tr>
+    <td valign="middle"><sub>ALGORITHM</sub></td>
+    <td valign="middle"><code>ed25519</code>, created 2026-08-15</td>
+  </tr>
+</table>
+
+```console
+$ curl -sL https://raw.githubusercontent.com/proofofbots/proofofbots/main/README.md | gpg --import
+$ gpg --fingerprint proofofbot@pm.me
+```
+
+Compare the printed fingerprint against the one above before you trust the key. Fetching it over
+the same channel as this page proves nothing on its own.
+
+<details>
+<summary>Public key block</summary>
+
+```
+-----BEGIN PGP PUBLIC KEY BLOCK-----
+
+mDMEaoCCCRYJKwYBBAHaRw8BAQdAbVlQJWopN5k0NFbGuomlpUNRGwmHLogNocab
+bgv3Tdy0HnByb29mb2Zib3RzIDxwcm9vZm9mYm90QHBtLm1lPoivBBMWCgBXFiEE
+F3MXQ97QWMWv2cLPzl4BvU4lksEFAmqAggkbFIAAAAAABAAObWFudTIsMi41KzEu
+MTIsMCwzAhsDBQsJCAcCAiICBhUKCQgLAgQWAgMBAh4HAheAAAoJEM5eAb1OJZLB
+eTIA/1XAL2mJrRWSbnojbZe6lt73dtEw9okgsFK+/yu3VBJPAP9L279LMRN7QiHi
+VNliFeVop9bQg4SCaWJf5AVx7P+LAg==
+=JQPW
+-----END PGP PUBLIC KEY BLOCK-----
+```
+
+</details>
