@@ -55,9 +55,9 @@
       <samp>04</samp>
     </td>
     <td valign="middle">
-      <b>kasada</b> &nbsp;<sub>in progress</sub><br />
-      Kasada Bot Defense. The name is all that gets disclosed until the
-      reproduction holds up.
+      <a href="https://proofofbots.github.io/web-re-toolkit/guides/kasada/"><b>kasada solver</b></a><br />
+      Kasada Bot Defence solver<br />
+      <a href="https://proofofbots.github.io/web-re-toolkit/guides/kasada/">Guide</a>
     </td>
   </tr>
   <tr>
