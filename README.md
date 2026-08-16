@@ -34,9 +34,10 @@
       <samp>02</samp>
     </td>
     <td valign="middle">
-      <b>kasada</b> &nbsp;<sub>in progress</sub><br />
-      Kasada Bot Defense. The name is all that gets disclosed until the
-      reproduction holds up.
+      <a href="https://github.com/proofofbots/web-re-toolkit"><b>web-re-toolkit</b></a><br />
+      Tooling for reversing obfuscated web bundles. Deobfuscation passes, instrumentation hooks
+      and the workflow used for the teardowns here.<br />
+      <a href="https://proofofbots.github.io/web-re-toolkit/">Docs</a>
     </td>
   </tr>
   <tr>
@@ -44,8 +45,9 @@
       <samp>03</samp>
     </td>
     <td valign="middle">
-      <b>undisclosed</b> &nbsp;<sub>next up</sub><br />
-      Another vendor in the same class. Named on release.
+      <a href="https://proofofbots.github.io/web-re-toolkit/guides/akamai/"><b>akamai solver</b></a><br />
+      Akamai Bot Manager sensor data, taken apart and rebuilt step by step.<br />
+      <a href="https://proofofbots.github.io/web-re-toolkit/guides/akamai/">Guide</a>
     </td>
   </tr>
   <tr>
@@ -53,8 +55,9 @@
       <samp>04</samp>
     </td>
     <td valign="middle">
-      <b>undisclosed</b> &nbsp;<sub>queued</sub><br />
-      Same treatment, different stack.
+      <b>kasada</b> &nbsp;<sub>in progress</sub><br />
+      Kasada Bot Defense. The name is all that gets disclosed until the
+      reproduction holds up.
     </td>
   </tr>
   <tr>
