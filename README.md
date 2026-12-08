@@ -72,7 +72,6 @@
   </tr>
 </table>
 
-<sub>Rows fill in as each teardown ships. Nothing is announced before it is reproducible.</sub>
 
 ---
 
@@ -98,8 +97,6 @@ $ curl -sL https://raw.githubusercontent.com/proofofbots/proofofbots/main/README
 $ gpg --fingerprint proofofbot@pm.me
 ```
 
-Compare the printed fingerprint against the one above before you trust the key. Fetching it over
-the same channel as this page proves nothing on its own.
 
 <details>
 <summary>Public key block</summary>
