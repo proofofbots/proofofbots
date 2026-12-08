@@ -65,8 +65,9 @@
       <samp>05</samp>
     </td>
     <td valign="middle">
-      <b>undisclosed</b> &nbsp;<sub>queued</sub><br />
-      Not saying yet.
+      <a href="https://github.com/proofofbots/cloudflare-challenge-solver"><b>cloudflare challenge solver</b></a><br />
+      CloudFlare Challenge Solver<br />
+      <a href="https://github.com/proofofbots/cloudflare-challenge-solver/raw/main/images/leaderboard.png">20K Rps</a>
     </td>
   </tr>
 </table>
